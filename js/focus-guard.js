@@ -1,0 +1,1 @@
+(function(){var e=document.documentElement;function n(t){e.getAttribute("data-input")!==t&&e.setAttribute("data-input",t)}addEventListener("pointerdown",function(){n("pointer")},!0),addEventListener("keydown",function(t){t.key==="Shift"||t.key==="Control"||t.key==="Alt"||t.key==="Meta"||n("key")},!0)})();
